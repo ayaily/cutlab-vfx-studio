@@ -6,6 +6,16 @@ A zero-cloud, local-first visual VFX & beat-sync studio built with **Python (`nu
 
 ---
 
+## Interface & Style Showcase / 界面与风格预览
+
+### Web Studio Workspace (12 Independent Presets + Real-Time Split Curtain)
+![CUTLAB Web Studio UI](docs/studio-ui.png)
+
+### Style Presets Comparison (`RAW` · `GLITCH` · `FILM` · `PRISM` · `CYBER` · `B&W`)
+![CUTLAB Preset Comparison](docs/presets-comparison.jpg)
+
+---
+
 ## Features / 核心功能
 
 - **Auto Hard-Cut Detection & Interactive Cut Timeline**: Automatically detects scene cuts via `ffmpeg` (`select='gt(scene, threshold)'`), displays clickable amber cut markers on the scrubber, and lets you manually add/remove cuts or adjust sensitivity.
